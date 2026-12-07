@@ -35,6 +35,13 @@ The board is intended for embedded systems development, electronics experimentat
 - USB ESD protection
 - Two-layer PCB with GND copper pours on both layers
 
+## Future Improvements
+
+- Adding text to pins on the PCB for easier use
+- Rerouting clock crystals away from GPIO tracks
+- Adding debug pads for easier testing
+- Making the PCB more compact
+
 ## Hardware Specifications
 
 | Specification | Description |
